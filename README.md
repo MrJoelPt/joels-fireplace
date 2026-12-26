@@ -1,2 +1,5 @@
-# joels-fireplace
-Moved to https://mrjoelpt.github.io/emberoom/
+# Moved
+
+This project is now **EmbeRoom**: https://mrjoelpt.github.io/emberoom/
+
+This page only sends old links to the new address.
